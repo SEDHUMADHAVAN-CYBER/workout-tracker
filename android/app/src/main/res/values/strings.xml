@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">sentrix workout</string>
+    <string name="title_activity_main">sentrix workout</string>
+    <string name="package_name">com.sentrix.app</string>
+    <string name="custom_url_scheme">com.sentrix.app</string>
+</resources>

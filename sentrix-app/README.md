@@ -45,10 +45,7 @@ npm init -y
 npm install @capacitor/core @capacitor/android @capacitor/ios
 npx cap init "Sentrix Workout Tracker" "com.sentrixcyberclub.workouttracker"
 # copy this sentrix-app folder's contents into ./www
-npx cap add android
-npx cap add ios
-npx cap open android   # opens Android Studio → Build > Build APK
-npx cap open ios       # opens Xcode → Product > Archive (needs a Mac + Apple dev account)
+in     # opens Xcode → Product > Archive (needs a Mac + Apple dev account)
 ```
 Capacitor wraps the existing HTML/CSS/JS as-is (no rewrite needed) and gives you
 real app icons/splash from the `icons/` folder already included.

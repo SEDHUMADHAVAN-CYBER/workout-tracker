@@ -1,0 +1,10 @@
+{
+	"appId": "com.sentrixcyberclub.workouttracker",
+	"appName": "Sentrix Workout Tracker",
+	"webDir": "www",
+	"backgroundColor": "#0a0e20",
+	"server": {
+		"androidScheme": "https"
+	},
+	"packageClassList": []
+}
